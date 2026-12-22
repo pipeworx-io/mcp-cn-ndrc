@@ -1,0 +1,33 @@
+{
+  "name": "@pipeworx/mcp-cn-ndrc",
+  "version": "0.1.0",
+  "description": "cn-ndrc -- policy documents published by China's National Development and Reform Commission (国家发展和改革委员会): notices (通知), announcements (公告), commission orders (发展改革委令), normative documents (规范性文件) and plan texts (规划文本). Keyless; read live per call, nothing stored.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./tools.json": "./tools.json",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "mcp-cn-ndrc": "bin/cli.js"
+  },
+  "files": ["bin/", "lib/", "tools.json", "server.json"],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "pipeworx", "cn-ndrc"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pipeworx-io/mcp-cn-ndrc.git"
+  },
+  "mcpName": "io.github.pipeworx-io/cn-ndrc",
+  "pipeworx": {
+    "mode": "gateway",
+    "slug": "cn-ndrc",
+    "gatewaySlug": "cn-ndrc",
+    "sourceHash": "v1-17dc6807e93c3b2037928e47e35cbbc2c6f64c3e1439200a9429101f20a8de1f",
+    "sourceCommit": "6d89755506029d5e3ce1d332787b26c7db18a843"
+  }
+}

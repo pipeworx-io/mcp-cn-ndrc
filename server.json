@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.pipeworx-io/cn-ndrc",
+  "title": "Cn Ndrc",
+  "description": "cn-ndrc -- policy documents published by China's National Development and Reform Commission…",
+  "version": "0.1.0",
+  "websiteUrl": "https://pipeworx.io/packs/cn-ndrc",
+  "repository": {
+    "url": "https://github.com/pipeworx-io/mcp-cn-ndrc",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gateway.pipeworx.io/cn-ndrc/mcp"
+    }
+  ]
+}
